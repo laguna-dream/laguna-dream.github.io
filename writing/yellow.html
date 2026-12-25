@@ -78,17 +78,19 @@
         }
 
         p {
-            animation: forget 60s 60s forwards;
+            opacity: 0.05;
+            transition: opacity 60s 60s;
+        }
+
+        @starting-style {
+            p {
+                opacity: 1;
+            }
         }
 
         p:hover {
-            animation: none;
-        }
-
-        @keyframes forget {
-            to {
-                opacity: 0.05;
-            }
+            opacity: 1;
+            transition: opacity 2s;
         }
     </style>
 
